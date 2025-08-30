@@ -2,7 +2,7 @@
 
 A stunning, interactive 3D portfolio built with React, Three.js, and Framer Motion. Experience cutting-edge web development with immersive 3D graphics, smooth animations, and modern design principles.
 
-![Portfolio Preview](https://img.shields.io/badge/Status-Live%20Demo-brightgreen)
+![Portfolio Preview](image.png)
 ![React](https://img.shields.io/badge/React-18.2.0-blue)
 ![Three.js](https://img.shields.io/badge/Three.js-R3F-orange)
 ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-11.18.2-purple)
