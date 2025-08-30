@@ -1,4 +1,4 @@
-# 🚀 Keith Mwai - Professional Portfolio
+# 🚀 Keith Mwai - Portfolio
 
 A stunning, interactive 3D portfolio built with React, Three.js, and Framer Motion. Experience cutting-edge web development with immersive 3D graphics, smooth animations, and modern design principles.
 
